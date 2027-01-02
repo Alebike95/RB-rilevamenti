@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW 2026 -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="8mm" height="7.9998mm" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="-10 2 808 808"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:xodm="http://www.corel.com/coreldraw/odm/2003">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .fil1 {fill:#FEFEFE}
+    .fil0 {fill:#2B2A29}
+    .fil2 {fill:#E7AB53}
+   ]]>
+  </style>
+ </defs>
+ <g id="Livello_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <g id="CONTROL_x0020_ZONE_x0020_END-FINE_x0020_ZONA_x0020_CONTROLLO">
+   <g>
+    <path class="fil0" d="M393.6 806.39c220.92,0 400,-179.08 400,-399.99 0,-220.91 -179.08,-399.99 -400,-399.99 -220.91,0 -400,179.08 -400,399.99 0,220.91 179.09,399.99 400,399.99z"/>
+   </g>
+   <ellipse class="fil2" cx="393.6" cy="406.4" rx="360" ry="359.99"/>
+   <rect class="fil0" transform="matrix(0.508987 -0.508987 0.410393 0.410393 103.681 668.035)" width="1083.61" height="68.92"/>
+   <rect class="fil0" transform="matrix(0.495936 -0.495936 0.410393 0.410393 40.7523 590.963)" width="1083.61" height="68.92"/>
+   <rect class="fil0" transform="matrix(0.495936 -0.495936 0.410393 0.410393 180.752 730.963)" width="1083.61" height="68.92"/>
+  </g>
+ </g>
+</svg>

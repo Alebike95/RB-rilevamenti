@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Creator: CorelDRAW -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="100" height="28" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 874.98 241.67"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:xodm="http://www.corel.com/coreldraw/odm/2003">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .str0 {stroke:#2B2B2A;stroke-width:20.84;stroke-miterlimit:10}
+    .fil1 {fill:none}
+    .fil2 {fill:#E31F25}
+    .fil0 {fill:white}
+   ]]>
+  </style>
+ </defs>
+ <g id="Livello_x0020_1">
+  
+  <g id="NEW_x0020_JERSEY">
+   <polygon class="fil0" points="10.42,231.24 864.56,231.24 864.56,172.92 827.06,139.58 781.23,10.42 97.92,10.42 52.09,139.58 10.42,177.08 "/>
+   <polygon class="fil1 str0" points="10.42,231.24 864.56,231.24 864.56,172.92 827.06,139.58 781.23,10.42 97.92,10.42 52.09,139.58 10.42,177.08 "/>
+   <polygon class="fil2" points="381.24,168.75 443.74,18.75 510.4,18.75 452.07,168.75 "/>
+   <polygon class="fil2" points="622.9,168.75 685.39,18.75 752.07,18.75 693.73,168.75 "/>
+   <polygon class="fil2" points="139.58,168.75 202.08,18.75 268.74,18.75 210.42,164.58 "/>
+  </g>
+ </g>
+</svg>

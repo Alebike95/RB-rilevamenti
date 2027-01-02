@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Creator: CorelDRAW -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="44" height="100" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 341.55 776.67"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:xodm="http://www.corel.com/coreldraw/odm/2003">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .fil0 {fill:yellow}
+    .fil1 {fill:#EF7F1A;fill-rule:nonzero}
+   ]]>
+  </style>
+ </defs>
+ <g id="Livello_x0020_1">
+  
+  <g>
+   <g>
+    <polygon class="fil0" points="86.97,463.9 4.76,773 336.89,773 261.25,463.9 "/>
+    <path class="fil1" d="M1.22 772.06l82.21 -309.1 7.08 1.88 -82.21 309.1 -3.54 2.72 -3.54 -4.61zm3.54 4.61l-4.76 0 1.22 -4.61 3.54 4.61zm332.13 0l-332.13 0 0 -7.33 332.13 0 3.56 2.79 -3.56 4.54zm3.56 -4.54l1.11 4.54 -4.66 0 3.56 -4.54zm-75.64 -309.1l75.64 309.1 -7.11 1.75 -75.64 -309.1 3.56 -4.54 3.56 2.79zm-3.56 -2.79l2.87 0 0.68 2.79 -3.56 -2.79zm-174.28 0l174.28 0 0 7.33 -174.28 0 -3.54 -4.61 3.54 -2.72zm-3.54 2.72l0.72 -2.72 2.82 0 -3.54 2.72z"/>
+   </g>
+   <g>
+    <polygon class="fil1" points="194.23,0 194.23,463.9 153.98,463.9 153.98,0 "/>
+   </g>
+  </g>
+ </g>
+</svg>

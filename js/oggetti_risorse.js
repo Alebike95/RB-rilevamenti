@@ -1,0 +1,1 @@
+const o={direzionale:"freccia"};export const risorsaApp=r=>o[r]||r;

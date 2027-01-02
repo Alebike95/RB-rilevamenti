@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prova ponte sul Surface</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#15181d;color:#eef1f5;font:16px/1.45 system-ui,sans-serif}
+main{max-width:1000px;margin:0 auto;padding:14px 14px 40px}
+h1{font-size:20px;margin:4px 0 2px}h2{font-size:16px;margin:18px 0 6px}
+p{margin:6px 0}.mu{color:#a7b0bd}.sm{font-size:14px}
+button,select,input,textarea{font:inherit;color:inherit;background:#2a313b;border:1px solid #465161;border-radius:8px;padding:10px 14px}
+button{cursor:pointer;min-height:44px}button.ok{background:#1f6feb;border-color:#1f6feb;color:#fff}button:disabled{opacity:.45}
+textarea{width:100%;height:70px;font-size:13px}
+.riga{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:8px 0}
+.due{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;align-items:start}
+.qr{background:#fff;border-radius:10px;padding:8px;max-width:min(420px,78vh);margin:0 auto}.qr svg{display:block;width:100%;height:auto}
+video{width:100%;max-height:52vh;background:#000;border-radius:10px;object-fit:cover}
+#stato{position:sticky;top:0;z-index:2;background:#2a313b;border-radius:8px;padding:10px 12px;margin:10px 0;font-weight:600}
+#stato.si{background:#17603a}#stato.no{background:#8a2b2b}
+ol,ul{padding-left:22px;margin:6px 0}li{margin:7px 0}
+table{border-collapse:collapse;width:100%}td{border-bottom:1px solid #333c48;padding:7px 6px;vertical-align:top}td:first-child{color:#a7b0bd;width:44%}
+pre{white-space:pre-wrap;word-break:break-word;font:12px/1.4 ui-monospace,monospace;background:#0e1115;border-radius:8px;padding:10px;max-height:260px;overflow:auto}
+#foto img{max-height:120px;border-radius:6px;margin:4px 6px 0 0}
+[hidden]{display:none!important}
+</style>
+</head>
+<body><main>
+<h1>Prova ponte sul Surface</h1>
+<p class="mu sm">Pagina di prova: non tocca il rilievo né l'archivio dell'app.</p>
+<p class="sm" id="pronta">Preparo la pagina…</p>
+<div id="stato">Non collegato</div>
+<p id="cosa"></p>
+<div class="riga"><button class="ok" id="collega">Collega</button></div>
+<section id="prove" hidden>
+<div class="riga"><button id="finte">Manda 20 foto finte</button><button id="vera">📷 Scatta e manda una foto</button><input id="file" type="file" accept="image/*" capture="environment" hidden></div>
+<p class="sm mu" id="avanza"></p>
+<ol class="sm">
+<li><b>Manda 20 foto finte</b> e aspetta che finisca.</li>
+<li><b>Scatta e manda una foto</b>: deve comparire sul Surface.</li>
+<li>Spegni i dati mobili lasciando l'hotspot acceso, aspetta un minuto e manda di nuovo le foto finte.</li>
+<li>Spegni lo schermo per 3 minuti, poi riaccendilo su questa pagina.</li>
+<li>Chiudi questa pagina, inquadra di nuovo il QR e premi Collega: deve tornare verde.</li>
+<li>Sul Surface: <b>Copia risultato</b>.</li>
+</ol></section>
+<h2>Risultato</h2><table id="tab"></table>
+<div class="riga"><button id="copia">Copia risultato</button></div>
+<details class="sm"><summary>Diario</summary><pre id="diario"></pre></details>
+</main>
+<script type="module" src="js/prova_ponte.js"></script>
+</body>
+</html>
